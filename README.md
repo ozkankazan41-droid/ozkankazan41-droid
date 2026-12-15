@@ -1,21 +1,21 @@
-### Hi, I'm Özkan 👋
+## Hi, I'm Özkan
 
-Barista by day, game developer by night, in Istanbul.
+I'm a game developer in Istanbul. I started making games on my iPhone with GDevelop in August 2025.
 
-I make games for phones. I'm working on **[Titan Survivors](https://github.com/ozkankazan41-droid/titan-survivors)**, a roguelite horde-survival game for iPhone, iPad and Android.
+### Titan Survivors
 
-<a href="https://github.com/ozkankazan41-droid/titan-survivors">
-  <img src="https://raw.githubusercontent.com/ozkankazan41-droid/titan-survivors/main/media/banner.jpg" alt="Titan Survivors: a hero faces Anubis, the titan of the Scorching Desert" width="100%">
-</a>
+[Titan Survivors](https://github.com/ozkankazan41-droid/titan-survivors) is a mobile horde-survival roguelite made with Unity 6, 2D URP and C#. In a standard run, the dungeon's titan appears at 20:00.
 
-#### Projects
+[![Titan Survivors: a hero faces Anubis, the titan of the Scorching Desert](https://raw.githubusercontent.com/ozkankazan41-droid/titan-survivors/main/media/banner.jpg)](https://github.com/ozkankazan41-droid/titan-survivors)
 
-- **[Titan Survivors](https://github.com/ozkankazan41-droid/titan-survivors)** · Unity, iOS and Android. The game has 8 playable heroes, 9 main weapons and 8 dungeons. In a standard run, the titan appears when the timer reaches **20:00**.
+I lead the design, choose the art, playtest and tune the game, and put together the store pages.
 
-#### How I work
+[Google Play](https://play.google.com/store/apps/details?id=com.titan.survivors&hl=tr) · [YouTube](https://www.youtube.com/@titansurvivors) · [TikTok](https://www.tiktok.com/@titansurvivors) · [Website](https://ozkankazan41-droid.github.io/)
 
-I design the game, direct the art, playtest and adjust the balance. I also put together the store pages. I use Claude from Anthropic to help with coding in Unity.
+### Tools
 
-**Tools** · Unity · GDevelop · Claude · Xcode · App Store Connect · Google Play Console · AdMob
+Unity · Blender · GDevelop · Xcode
 
-**Follow Titan Survivors** · [YouTube](https://www.youtube.com/@titansurvivors) · [TikTok](https://www.tiktok.com/@titansurvivors) · [Website](https://ozkankazan41-droid.github.io/)
+### SON FİŞEK
+
+[Player support, privacy policy and terms](https://github.com/ozkankazan41-droid/son-fisek-destek), in Turkish and English.
