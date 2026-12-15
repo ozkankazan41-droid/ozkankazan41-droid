@@ -18,4 +18,6 @@ Unity · Blender · GDevelop · Xcode
 
 ### SON FİŞEK
 
+SON FİŞEK is an offline single-player strategy game by SonFisekStudio.
+
 [Player support, privacy policy and terms](https://github.com/ozkankazan41-droid/son-fisek-destek), in Turkish and English.
